@@ -6,14 +6,15 @@ template = "page.html"
 
 [extra]
 status = "draft"
-updated = "20.10.2026"
+updated = "20.11.2026"
 +++
 
 Wir sammeln so wenig wie möglich — und nur für klare Zwecke.
 
 ## Was wir erfassen
 
-- Kontaktformulare / Join / Volunteer: Name (optional), E-Mail, ggf. Skills/Interessen
+- Kontaktformulare / Volunteer: Name (optional), E-Mail, ggf. Skills/Interessen
+- Mitgliedschaftsanträge: Name, E-Mail, Postadresse, Beitragskategorie, freiwillige Angaben zur Mitarbeit, Erklärungen. Die Mitgliedschaft legt eine politische Ansicht offen (besonders schützenswerte Daten); Zweck, Speicherort und Aufbewahrung stehen in der [Datenschutzerklärung der Hauptseite](https://die-zukunft.ch/datenschutz/#mitgliedschaft)
 - Technische Logs (minimal) zur Stabilität & Sicherheit
 
 ## Wofür

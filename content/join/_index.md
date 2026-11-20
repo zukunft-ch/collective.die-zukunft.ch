@@ -22,5 +22,8 @@ Du kannst auf drei Stufen mitmachen:
 ## 3) Mitglied werden
 
 - Formaler Beitritt zum Verein, mit Stimmrecht an der Mitgliederversammlung
+- Voraussetzungen: mindestens 16 Jahre alt, Anerkennung der [Statuten](/governance/statuten/)
+- Pflichten: nur der Jahresbeitrag; Mitarbeit ist freiwillig
+- Antrag: [Mitgliedschaftsformular](https://die-zukunft.ch/mitmachen/#mitglied)
 
-Für alle drei Stufen: das [Mitmachen-Formular der Hauptseite](https://die-zukunft.ch/mitmachen/).
+Für Stufe 1 und 2: die [Mitmachen-Seite der Hauptseite](https://die-zukunft.ch/mitmachen/).
