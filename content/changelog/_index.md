@@ -7,6 +7,10 @@ template = "section.html"
 status = "draft"
 +++
 
+## 2026-11-21
+
+- Mitmachen: Ablauf nach dem Mitgliedschaftsantrag beschrieben (Eingang, Entscheid, Mitteilung, Beitrag, vertrauliches Mitgliederverzeichnis).
+
 ## 2026-10-20
 
 - Platzhalter durch klare Statusangaben ersetzt: Was noch fehlt, ist als fehlend markiert und wird nachgetragen.
